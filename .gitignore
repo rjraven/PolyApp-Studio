@@ -1,0 +1,25 @@
+# Code-only repo: ignore everything, then allow the app's code back in.
+/*
+!/.gitignore
+!/README.md
+!/DESIGN.md
+
+# Unity project code
+!/Assets/
+/Assets/*
+!/Assets/PolyApp/
+!/Assets/PolyApp.meta
+!/Assets/PolyAppLogger/
+!/Assets/PolyAppLogger.meta
+!/Assets/UniversalRenderPipelineGlobalSettings.asset
+!/Assets/UniversalRenderPipelineGlobalSettings.asset.meta
+!/Assets/DefaultVolumeProfile.asset
+!/Assets/DefaultVolumeProfile.asset.meta
+!/Packages/
+!/ProjectSettings/
+
+# Helper tools (code only)
+!/tools/
+/tools/roblox-avatar-export/
+/tools/**/__pycache__/
+/tools/**/*.npy
